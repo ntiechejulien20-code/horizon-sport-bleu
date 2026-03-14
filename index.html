@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horizon Bleu Sport — Accueil</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="scroll-progress" id="scroll-progress"></div>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Horizon Bleu Sport</a>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link active">Accueil</a>
+                <a href="products.html" class="nav-link">Produits</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-toggle" id="cart-toggle" type="button">
+                    🛒 <span class="cart-count" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Bienvenue chez Horizon Bleu Sport</h1>
+                <p>Maillots, équipements et accessoires pour les passionnés de sport.</p>
+                <a class="btn btn-primary" href="products.html">Découvrir nos produits</a>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Nos meilleures ventes</h2>
+                <p class="lead">Faites défiler les articles — le mouvement ne s'arrête jamais.</p>
+
+                <div class="auto-scroll-row" data-interval="1000">
+                    <article class="card" data-product-id="maillot-pro" data-product-name="Maillot Pro" data-product-price="26200" data-product-image="image/IMG-20260309-WA0002.jpg">
+                        <img src="image/IMG-20260309-WA0002.jpg" alt="Maillot 1" />
+                        <div class="card-body">
+                            <h3>Maillot Pro</h3>
+                            <p class="price">26 200 FCFA</p>
+                            <button class="btn add-to-cart" type="button">Ajouter au panier</button>
+                        </div>
+                    </article>
+                    <article class="card" data-product-id="short-entraînement" data-product-name="Short d'entraînement" data-product-price="16300" data-product-image="image/IMG-20260309-WA0005.jpg">
+                        <img src="image/IMG-20260309-WA0005.jpg" alt="Maillot 2" />
+                        <div class="card-body">
+                            <h3>Short d'entraînement</h3>
+                            <p class="price">16 300 FCFA</p>
+                            <button class="btn add-to-cart" type="button">Ajouter au panier</button>
+                        </div>
+                    </article>
+                    <article class="card" data-product-id="chaussures-sport" data-product-name="Chaussures de sport" data-product-price="45900" data-product-image="image/IMG-20260309-WA0010.jpg">
+                        <img src="image/IMG-20260309-WA0010.jpg" alt="Chaussures" />
+                        <div class="card-body">
+                            <h3>Chaussures de sport</h3>
+                            <p class="price">45 900 FCFA</p>
+                            <button class="btn add-to-cart" type="button">Ajouter au panier</button>
+                        </div>
+                    </article>
+                    <article class="card" data-product-id="sac-sport" data-product-name="Sac de sport" data-product-price="22900" data-product-image="image/IMG-20260309-WA0020.jpg">
+                        <img src="image/IMG-20260309-WA0020.jpg" alt="Sac" />
+                        <div class="card-body">
+                            <h3>Sac de sport</h3>
+                            <p class="price">22 900 FCFA</p>
+                            <button class="btn add-to-cart" type="button">Ajouter au panier</button>
+                        </div>
+                    </article>
+                    <article class="card" data-product-id="casquette" data-product-name="Casquette" data-product-price="9800" data-product-image="image/IMG-20260309-WA0030.jpg">
+                        <img src="image/IMG-20260309-WA0030.jpg" alt="Casquette" />
+                        <div class="card-body">
+                            <h3>Casquette</h3>
+                            <p class="price">9 800 FCFA</p>
+                            <button class="btn add-to-cart" type="button">Ajouter au panier</button>
+                        </div>
+                    </article>
+                    <article class="card" data-product-id="equipement-complet" data-product-name="Équipement complet" data-product-price="78700" data-product-image="image/IMG-20260309-WA0040.jpg">
+                        <img src="image/IMG-20260309-WA0040.jpg" alt="Equipement" />
+                        <div class="card-body">
+                            <h3>Équipement complet</h3>
+                            <p class="price">78 700 FCFA</p>
+                            <button class="btn add-to-cart" type="button">Ajouter au panier</button>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="note">💡 Astuce : passez votre souris sur le carrousel pour stopper le défilement.</p>
+            </div>
+        </section>
+
+        <section class="section section--dark">
+            <div class="container">
+                <h2>Pourquoi Horizon Sport Bleu ?</h2>
+                <div class="features">
+                    <div class="feature">
+                        <h3>Collection variée</h3>
+                        <p>Trouvez les dernières tenues et équipements pour tous les sports.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Livraison rapide</h3>
+                        <p>Nous expédions rapidement partout en France.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Qualité garantie</h3>
+                        <p>Des produits testés et approuvés par des sportifs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© Julien Dev — Tous droits réservés.</p>
+            <p><a href="contact.html">Nous contacter</a> • <a href="products.html">Voir tous les produits</a></p>
+        </div>
+    </footer>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Panier">
+        <header class="cart-header">
+            <h2>Votre panier</h2>
+            <button class="cart-close" id="cart-close" type="button" aria-label="Fermer">✕</button>
+        </header>
+        <div class="cart-items" id="cart-items"></div>
+        <footer class="cart-footer">
+            <div class="cart-total">Total : <strong id="cart-total">0</strong> FCFA</div>
+            <button class="btn btn-primary" id="checkout-btn" type="button">Valider la commande</button>
+        </footer>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>

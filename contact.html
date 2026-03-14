@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horizon Bleu Sport — Contact</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="scroll-progress" id="scroll-progress"></div>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Horizon Bleu Sport</a>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="products.html" class="nav-link">Produits</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-toggle" id="cart-toggle" type="button">
+                    🛒 <span class="cart-count" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Contactez-nous</h1>
+                <p>Une question sur une commande, un produit ou une livraison ? Nous sommes là pour vous aider.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Écrivez-nous</h2>
+                <p class="lead">Remplissez le formulaire ci-dessous et nous vous répondrons dans les plus brefs délais.</p>
+
+                <form class="contact-form" action="#" method="post" onsubmit="alert('Merci, votre message a été envoyé !'); return false;">
+                    <div class="field-row">
+                        <label for="name">Nom</label>
+                        <input id="name" name="name" type="text" placeholder="Votre nom" required />
+                    </div>
+                    <div class="field-row">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="contact@exemple.com" required />
+                    </div>
+                    <div class="field-row">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="submit">Envoyer</button>
+                </form>
+
+                <div class="contact-info">
+                    <h3>Nos coordonnées</h3>
+                    <p>📍 Horizon Bleu Sport, Cameroun(douala), Nsape</p>
+                    <p>✉️ contact@horizonsportbleu.fr</p>
+                    <p>📞 +237 689786064</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© Julien Dev — Tous droits réservés.</p>
+            <p><a href="index.html">Accueil</a> • <a href="products.html">Produits</a></p>
+        </div>
+    </footer>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Panier">
+        <header class="cart-header">
+            <h2>Votre panier</h2>
+            <button class="cart-close" id="cart-close" type="button" aria-label="Fermer">✕</button>
+        </header>
+        <div class="cart-items" id="cart-items"></div>
+        <footer class="cart-footer">
+            <div class="cart-total">Total : <strong id="cart-total">0</strong> FCFA</div>
+            <button class="btn btn-primary" id="checkout-btn" type="button">Valider la commande</button>
+        </footer>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
